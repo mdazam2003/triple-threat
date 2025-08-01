@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Water Gun Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="heading">
+    <h1>Snake Water Gun</h1>
+  </div>
+
+  <div class="game-container">
+    <div>
+      <div class="choice-display" id="user1-choice"></div>
+      <div class="player-box" id="user1-box">Ronaldo</div>
+    </div>
+    <div>
+      <div class="choice-display" id="user2-choice"></div>
+      <div class="player-box" id="user2-box">Messi</div>
+    </div>
+  </div>
+    
+  <div class="buttons">
+    <button onclick="makeChoice('Snake')">Snake</button>
+    <button onclick="makeChoice('Water')">Water</button>
+    <button onclick="makeChoice('Gun')">Gun</button>
+  </div>
+
+  <div class="rules">
+    <h2>Snake Water Gun - Rules</h2>
+    <ul>
+      <li><span class="emoji">1️⃣</span> Snake drinks Water → <strong>Snake wins</strong></li>
+      <li><span class="emoji">2️⃣</span> Water douses Gun → <strong>Water wins</strong></li>
+      <li><span class="emoji">3️⃣</span> Gun kills Snake → <strong>Gun wins</strong></li>
+      <li><span class="emoji">4️⃣</span> Same choices → <strong>It's a Tie</strong></li>
+    </ul>
+  </div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
